@@ -1,30 +1,31 @@
 ## Bessie (Pengjin) Wang
 
-Works on applied machine learning and the software around it, mostly in financial operations and legal analytics. Columbia University (Barnard College).
+Builds data and AI systems, and the backend work that keeps them reliable, mostly in financial operations and legal analytics. Columbia University (Barnard College), B.A. in Data Science.
 
 ### Experience
 
-- **Arch**, Senior Associate, Data Operations (2026 – Present). Data-quality validation for incoming client records, support ticket classification and routing, churn modeling, and performance fixes for internal operations tools
-- **Keystone**, Data Science Associate (2024 – 2026). RAG, LLM fine-tuning, near-duplicate detection, and lead-generation pipelines for litigation and consulting work
-- **CRIS Lab, Columbia University**, Undergrad Researcher (2023). OCR fine-tuning to convert scanned chemistry formulas into LaTeX
+- **Arch**, Data Operations (2026 – Present). Database and application performance, data-quality validation, and AI-assisted support tooling
+- **Keystone**, Data Science (2024 – 2026). Retrieval systems, LLM classification, and data pipelines for litigation and consulting work
+- **CRIS Lab, Columbia University**, Undergraduate Researcher (2023). OCR fine-tuning to convert scanned chemistry formulas into LaTeX
 
 ### Skills
 
-- **Languages:** Python, SQL, R, TypeScript
-- **ML / LLM:** LightGBM, XGBoost, PyTorch, TensorFlow, Transformers, LoRA fine-tuning, RAG, OCR
-- **Data & Cloud:** Airflow, Docker, AWS, GCP, Git
+- **Languages:** Python, SQL, TypeScript, Java, R; learning C
+- **Systems & Cloud:** PostgreSQL, MySQL, Airflow, Docker, AWS, GCP, Git
+- **ML / LLM:** PyTorch, TensorFlow, Transformers, LightGBM, XGBoost, RAG, OCR
 - **Web:** FastAPI, React, Streamlit
 
 ### Selected Projects
-#### Data Science
-- [**LSTM Emulator for Climate-Model Physics**](https://github.com/BessiePengjinWang/climsim-rnn-emulator): sequence model over atmospheric columns, outperforming linear regression on all 10 targets
-- [**COMPAS Fairness Diagnostics**](https://github.com/BessiePengjinWang/compas-fairness-diagnostics): bias audit of a recidivism classifier using accuracy-constrained threshold tuning and Shapley-based feature selection
-- [**Hazard Mitigation Analysis**](https://github.com/BessiePengjinWang/hazard-mitigation-analysis): R Shiny app on FEMA mitigation funding, with random forests for award size and disaster-type mix
-- [**Instacart Recommendation System**](https://github.com/BessiePengjinWang/instacart-recommendation-system): grocery reorder prediction on 13M samples, deployed with FastAPI
 
-#### Full-Stack
-- [**Music Discovery Platform**](https://github.com/BessiePengjinWang/music-rating-app): React + FastAPI with personalized recommendations
-- **CUFER**: SaaS for employer reviews (React, AWS S3/RDS, GCP microservices)
+#### Systems & Full-Stack
+- **CUFER**: employer review platform on AWS and GCP with React and microservices, with cross-cloud write consistency
+- [**Music Discovery Platform**](https://github.com/BessiePengjinWang/music-rating-app): React + FastAPI app with personalized recommendations
+- [**Instacart Recommendation System**](https://github.com/BessiePengjinWang/instacart-recommendation-system): grocery reorder prediction on 13M samples, served with FastAPI
+
+#### Data Science & ML
+- [**LSTM Emulator for Climate-Model Physics**](https://github.com/BessiePengjinWang/climsim-rnn-emulator): sequence model over atmospheric columns, outperforming linear regression on all 10 targets
+- [**COMPAS Fairness Diagnostics**](https://github.com/BessiePengjinWang/compas-fairness-diagnostics): bias audit of a recidivism classifier using threshold tuning and Shapley-based feature selection
+- [**Hazard Mitigation Analysis**](https://github.com/BessiePengjinWang/hazard-mitigation-analysis): R Shiny app analyzing FEMA mitigation funding with random forests
 
 ### Connect
 
